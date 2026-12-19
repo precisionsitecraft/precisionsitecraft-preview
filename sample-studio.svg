@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="64" viewBox="0 0 192 64">
+  <style>
+    path, text { fill: #111111; }
+    @media (prefers-color-scheme: dark) {
+      path, text { fill: #f1f5f9; }
+    }
+  </style>
+  <path d="M12 44V20h24v24zM18 38V26h12v12z" fill="#111111" fill-rule="evenodd"/>
+  <text x="48" y="29" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#111111">SAMPLE</text>
+  <text x="48" y="48" font-family="system-ui, sans-serif" font-size="14" fill="#111111">STUDIO</text>
+</svg>
